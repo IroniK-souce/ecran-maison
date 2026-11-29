@@ -1,27 +1,27 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "maj": "06:18",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Coquillettes crémeuses au poulet et à la tomate",
-  "temps": "",
+  "nom": "Blanquette de légumes d'hiver",
+  "temps": "30 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/pates-au-poulet-et-a-la-tomate-40089",
+  "url": "https://www.demotivateur.fr/food/blanquette-aux-legumes-la-recette-vegetarienne-prete-en-20-minutes-parfaite-pour-un-dimanche-en-famille-47397",
   "portions": 4,
   "ingredients": [
-   "400 g de filets de poulet",
-   "1 c. à café de paprika",
-   "3 brins de thym frais",
-   "1 gousse d'ail",
-   "400 g de coquillettes",
-   "200 g de sauce tomate cuisinée",
-   "10 cl de crème liquide entière",
-   "5 brins de persil"
+   "6 carottes",
+   "4 poireaux",
+   "300 g de champignons",
+   "20 cl de crème liquide entière",
+   "50 cl de bouillon de légumes",
+   "1 bouquet garni",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Blanquette de légumes d'hiver",
   "Coquillettes crémeuses au poulet et à la tomate",
   "Pâtes aux poireaux et sauce au bleu",
   "Cabillaud en croûte de chorizo",
@@ -41,25 +41,6 @@
   "Quiche poulet, champignons et brocolis"
  ],
  "menu": [
-  {
-   "date": "2026-11-28",
-   "nom": "Coquillettes crémeuses au poulet et à la tomate",
-   "temps": "",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/pates-au-poulet-et-a-la-tomate-40089",
-   "portions": 4,
-   "ingredients": [
-    "400 g de filets de poulet",
-    "1 c. à café de paprika",
-    "3 brins de thym frais",
-    "1 gousse d'ail",
-    "400 g de coquillettes",
-    "200 g de sauce tomate cuisinée",
-    "10 cl de crème liquide entière",
-    "5 brins de persil"
-   ]
-  },
   {
    "date": "2026-11-29",
    "nom": "Blanquette de légumes d'hiver",
@@ -157,23 +138,23 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-11-28",
-   "debut": "10:00",
-   "fin": "11:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
-   "date": "2026-11-28",
-   "debut": "12:45",
-   "fin": "18:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
    "date": "2026-11-30",
    "debut": "19:15",
    "fin": "23:00",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-05",
+   "debut": "09:00",
+   "fin": "10:30",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-05",
+   "debut": "13:00",
+   "fin": "18:30",
    "nom": "CGR",
    "qui": "Lisa"
   }
