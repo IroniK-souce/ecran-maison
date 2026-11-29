@@ -484,7 +484,7 @@ function calendarHtml(opt){
   ((jour && jour.planning) || []).forEach(function(x){
     if(!blocks[x.date] || !x.debut) return;
     var a = hmin(x.debut), b = x.fin ? hmin(x.fin) : a + 60; if(b <= a) b = 24 * 60;
-    blocks[x.date].push({a: a, b: b, k: persoCls(x.qui), t: (x.qui ? x.qui + ' · ' : '') + x.nom, h: hc(x.debut) + (x.fin ? '–' + hc(x.fin) : '')}); any = true;
+    blocks[x.date].push({a: a, b: b, k: persoCls(x.qui), q: (function(n){ return n.length > 6 ? n.slice(0, 5) : n; })(x.qui || x.nom || ''), h2: x.fin ? hc(x.debut) + '–<br>' + hc(x.fin) : '', t: (x.qui ? x.qui + ' · ' : '') + x.nom, h: hc(x.debut) + (x.fin ? '–' + hc(x.fin) : '')}); any = true;
   });
   if(!opt.travail) ((jour && jour.agenda) || []).forEach(function(x){
     if(!blocks[x.date]) return;
@@ -507,9 +507,19 @@ function calendarHtml(opt){
     h += '<div class="cal-d' + (d === tk ? ' today' : '') + '"><div class="cal-h">' + JOURS[dt.getDay()].slice(0, 3) + '<b>' + dt.getDate() + '</b></div>';
     if(hasAll) h += '<div class="cal-a">' + allday[d].map(function(t){ return '<div>' + esc(t) + '</div>'; }).join('') + '</div>';
     h += '<div class="cal-g" style="height:' + H + 'px;background-size:100% ' + (60 * px).toFixed(2) + 'px">';
-    blocks[d].forEach(function(x){
-      var top = (x.a - lo) * px, ht = Math.max(22, (x.b - x.a) * px - 2), big = ht >= 58;
-      h += '<div class="cal-b ' + x.k + '" style="top:' + top.toFixed(1) + 'px;height:' + ht.toFixed(1) + 'px">' + (big || x.k === 'rdv' ? '<b>' + esc(x.t) + '</b>' : '') + (x.k === 'rdv' && !big && ht < 44 ? '' : '<span>' + esc(x.h) + '</span>') + '</div>';
+    /* créneaux qui se chevauchent : côte à côte */
+    var bl = blocks[d].slice().sort(function(p, q){ return p.a - q.a; }), grp = [], gEnd = -1;
+    function fermeGrp(){ var n = 0; grp.forEach(function(x){ n = Math.max(n, x.col + 1); }); grp.forEach(function(x){ x.n = n; }); grp = []; }
+    bl.forEach(function(x){
+      if(x.a >= gEnd) fermeGrp();
+      var used = grp.filter(function(y){ return y.b > x.a; }).map(function(y){ return y.col; }), c = 0;
+      while(used.indexOf(c) >= 0) c++;
+      x.col = c; grp.push(x); gEnd = Math.max(gEnd, x.b);
+    });
+    fermeGrp();
+    bl.forEach(function(x){
+      var top = (x.a - lo) * px, ht = Math.max(22, (x.b - x.a) * px - 2), big = ht >= 58, w = 100 / x.n;
+      h += '<div class="cal-b ' + x.k + '" style="top:' + top.toFixed(1) + 'px;height:' + ht.toFixed(1) + 'px' + (x.n > 1 ? ';left:calc(' + (x.col * w).toFixed(2) + '% + 2px);right:auto;width:calc(' + w.toFixed(2) + '% - 4px)' : '') + '"' + (x.n > 1 ? ' data-n="2"' : '') + '>' + (big || x.k === 'rdv' ? '<b>' + esc(x.n > 1 && x.q ? x.q : x.t) + '</b>' : '') + (x.k === 'rdv' && !big && ht < 44 ? '' : '<span>' + (x.n > 1 && x.h2 && ht >= 50 ? x.h2.split('<br>').map(esc).join('<br>') : esc(x.h)) + '</span>') + '</div>';
     });
     if(d === tk && nowM >= lo && nowM <= hi) h += '<div class="cal-now" style="top:' + ((nowM - lo) * px).toFixed(1) + 'px"></div>';
     h += '</div></div>';
