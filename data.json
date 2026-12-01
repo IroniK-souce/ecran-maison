@@ -1,29 +1,34 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "maj": "06:18",
  "agenda_relie": true,
- "agenda": [],
+ "agenda": [
+  {
+   "date": "2026-12-06",
+   "heure": "19:30",
+   "fin": "22:30",
+   "titre": "repas chez andréa"
+  }
+ ],
  "plat": {
-  "nom": "Saucisses aux lentilles",
-  "temps": "",
+  "nom": "Saumon à la crème et au pesto",
+  "temps": "30 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/saucisses-aux-lentilles-18119",
-  "portions": 2,
+  "url": "https://www.demotivateur.fr/food/recette/saumon-a-la-creme-et-au-pesto-2639",
+  "portions": 4,
   "ingredients": [
-   "200 g de lentilles vertes",
-   "2 saucisses de Toulouse",
-   "2 carottes",
-   "1 oignon rouge",
-   "1 pomme de terre",
-   "1 gousse d'ail",
-   "Quelques feuilles de laurier",
-   "1 poignée de coriandre",
+   "4 pavés de saumon",
+   "2 échalotes",
+   "20 g de beurre",
+   "20 cl de crème fraîche entière",
+   "3 c. à soupe de pesto",
    "Huile d'olive",
    "Poivre"
   ]
  },
  "plats_recents": [
+  "Saumon à la crème et au pesto",
   "Saucisses aux lentilles",
   "Blanquette de légumes d'hiver",
   "Coquillettes crémeuses au poulet et à la tomate",
@@ -45,27 +50,6 @@
   "Quiche poulet, champignons et brocolis"
  ],
  "menu": [
-  {
-   "date": "2026-11-30",
-   "nom": "Saucisses aux lentilles",
-   "temps": "",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/saucisses-aux-lentilles-18119",
-   "portions": 2,
-   "ingredients": [
-    "200 g de lentilles vertes",
-    "2 saucisses de Toulouse",
-    "2 carottes",
-    "1 oignon rouge",
-    "1 pomme de terre",
-    "1 gousse d'ail",
-    "Quelques feuilles de laurier",
-    "1 poignée de coriandre",
-    "Huile d'olive",
-    "Poivre"
-   ]
-  },
   {
    "date": "2026-12-01",
    "nom": "Saumon à la crème et au pesto",
@@ -124,20 +108,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-11-30",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
-   "date": "2026-11-30",
-   "debut": "19:15",
-   "fin": "23:00",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
    "date": "2026-12-02",
    "debut": "09:00",
    "fin": "17:00",
@@ -190,6 +160,20 @@
    "date": "2026-12-06",
    "debut": "12:45",
    "fin": "18:30",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-07",
+   "debut": "17:00",
+   "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-07",
+   "debut": "19:15",
+   "fin": "23:00",
    "nom": "CGR",
    "qui": "Lisa"
   }
