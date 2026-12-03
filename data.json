@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "maj": "06:18",
+ "date": "2026-12-03",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [
   {
@@ -11,23 +11,24 @@
   }
  ],
  "plat": {
-  "nom": "Gratin de pâtes à la viande hachée",
-  "temps": "35 min",
+  "nom": "Tarte fine aux poireaux et chèvre frais",
+  "temps": "30 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/gratin-de-pates-facile-et-rapide-a-la-viande-hachee-2020",
-  "portions": 4,
+  "url": "https://www.demotivateur.fr/food/vous-allez-adorer-cette-tarte-fine-vegetarienne-et-gourmande-pour-un-diner-express-en-moins-de-30-minutes-46829",
+  "portions": 6,
   "ingredients": [
-   "400 g de pâtes",
-   "250 g de viande hachée",
-   "1 boîte de pulpe de tomates",
-   "1 oignon",
-   "150 g de fromage râpé",
+   "1 pâte feuilletée",
+   "3 poireaux",
+   "150 g de chèvre frais",
+   "2 œufs",
+   "20 cl de crème",
    "Huile d'olive",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Tarte fine aux poireaux et chèvre frais",
   "Gratin de pâtes à la viande hachée",
   "Saumon à la crème et au pesto",
   "Saucisses aux lentilles",
@@ -47,28 +48,9 @@
   "Papillotes de saumon aux légumes d'hiver",
   "Curry de pois chiches au lait de coco et épinards",
   "Gratin de pâtes au jambon et au fromage",
-  "Velouté de potimarron et châtaignes rôties",
-  "Quiche poulet, champignons et brocolis"
+  "Velouté de potimarron et châtaignes rôties"
  ],
  "menu": [
-  {
-   "date": "2026-12-02",
-   "nom": "Gratin de pâtes à la viande hachée",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/gratin-de-pates-facile-et-rapide-a-la-viande-hachee-2020",
-   "portions": 4,
-   "ingredients": [
-    "400 g de pâtes",
-    "250 g de viande hachée",
-    "1 boîte de pulpe de tomates",
-    "1 oignon",
-    "150 g de fromage râpé",
-    "Huile d'olive",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-03",
    "nom": "Tarte fine aux poireaux et chèvre frais",
@@ -183,13 +165,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-02",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-03",
    "debut": "17:00",
    "fin": "23:00",
@@ -251,6 +226,13 @@
    "fin": "23:00",
    "nom": "CGR",
    "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-09",
+   "debut": "09:00",
+   "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
   }
  ]
 }
