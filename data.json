@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "maj": "06:17",
+ "date": "2026-12-04",
+ "maj": "06:18",
  "agenda_relie": true,
  "agenda": [
   {
@@ -11,23 +11,22 @@
   }
  ],
  "plat": {
-  "nom": "Tarte fine aux poireaux et chèvre frais",
-  "temps": "30 min",
+  "nom": "Poulet sauce moutarde",
+  "temps": "20 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/vous-allez-adorer-cette-tarte-fine-vegetarienne-et-gourmande-pour-un-diner-express-en-moins-de-30-minutes-46829",
-  "portions": 6,
+  "url": "https://www.demotivateur.fr/food/recette/poulet-sauce-moutarde-2294",
+  "portions": 2,
   "ingredients": [
-   "1 pâte feuilletée",
-   "3 poireaux",
-   "150 g de chèvre frais",
-   "2 œufs",
-   "20 cl de crème",
-   "Huile d'olive",
+   "2 beaux filets de poulet",
+   "1 filet d'huile d'olive",
+   "100 g de crème fraîche épaisse",
+   "30 g de moutarde",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Poulet sauce moutarde",
   "Tarte fine aux poireaux et chèvre frais",
   "Gratin de pâtes à la viande hachée",
   "Saumon à la crème et au pesto",
@@ -47,28 +46,9 @@
   "Risotto aux champignons et parmesan",
   "Papillotes de saumon aux légumes d'hiver",
   "Curry de pois chiches au lait de coco et épinards",
-  "Gratin de pâtes au jambon et au fromage",
-  "Velouté de potimarron et châtaignes rôties"
+  "Gratin de pâtes au jambon et au fromage"
  ],
  "menu": [
-  {
-   "date": "2026-12-03",
-   "nom": "Tarte fine aux poireaux et chèvre frais",
-   "temps": "30 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/vous-allez-adorer-cette-tarte-fine-vegetarienne-et-gourmande-pour-un-diner-express-en-moins-de-30-minutes-46829",
-   "portions": 6,
-   "ingredients": [
-    "1 pâte feuilletée",
-    "3 poireaux",
-    "150 g de chèvre frais",
-    "2 œufs",
-    "20 cl de crème",
-    "Huile d'olive",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-04",
    "nom": "Poulet sauce moutarde",
@@ -165,13 +145,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-03",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-04",
    "debut": "09:00",
    "fin": "17:00",
@@ -231,6 +204,13 @@
    "date": "2026-12-09",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-10",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
