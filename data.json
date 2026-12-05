@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "maj": "06:18",
+ "date": "2026-12-05",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [
   {
@@ -11,21 +11,24 @@
   }
  ],
  "plat": {
-  "nom": "Poulet sauce moutarde",
-  "temps": "20 min",
+  "nom": "Gratin de gnocchis au potimarron",
+  "temps": "40 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/poulet-sauce-moutarde-2294",
-  "portions": 2,
+  "url": "https://www.demotivateur.fr/food/le-gratin-de-gnocchis-simple-et-pas-cher-que-vous-allez-refaire-tout-cet-hiver-pour-regaler-toute-la-famille-recette-prete-en-10-minutes-46736",
+  "portions": 4,
   "ingredients": [
-   "2 beaux filets de poulet",
-   "1 filet d'huile d'olive",
-   "100 g de crème fraîche épaisse",
-   "30 g de moutarde",
-   "Sel, poivre"
+   "500 g de gnocchis",
+   "400 g de potimarron",
+   "20 cl de crème fraîche",
+   "1 oignon",
+   "100 g de fromage râpé",
+   "Huile d'olive",
+   "Sel, poivre, muscade"
   ]
  },
  "plats_recents": [
+  "Gratin de gnocchis au potimarron",
   "Poulet sauce moutarde",
   "Tarte fine aux poireaux et chèvre frais",
   "Gratin de pâtes à la viande hachée",
@@ -45,26 +48,9 @@
   "Chili con carne express",
   "Risotto aux champignons et parmesan",
   "Papillotes de saumon aux légumes d'hiver",
-  "Curry de pois chiches au lait de coco et épinards",
-  "Gratin de pâtes au jambon et au fromage"
+  "Curry de pois chiches au lait de coco et épinards"
  ],
  "menu": [
-  {
-   "date": "2026-12-04",
-   "nom": "Poulet sauce moutarde",
-   "temps": "20 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/poulet-sauce-moutarde-2294",
-   "portions": 2,
-   "ingredients": [
-    "2 beaux filets de poulet",
-    "1 filet d'huile d'olive",
-    "100 g de crème fraîche épaisse",
-    "30 g de moutarde",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-05",
    "nom": "Gratin de gnocchis au potimarron",
@@ -145,13 +131,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-04",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-05",
    "debut": "09:00",
    "fin": "10:30",
@@ -211,6 +190,13 @@
    "date": "2026-12-10",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-11",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
