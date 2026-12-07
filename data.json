@@ -1,36 +1,30 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "maj": "06:18",
  "agenda_relie": true,
- "agenda": [
-  {
-   "date": "2026-12-06",
-   "heure": "19:30",
-   "fin": "22:30",
-   "titre": "repas chez andréa"
-  }
- ],
+ "agenda": [],
  "plat": {
-  "nom": "Côtes de porc aux pommes",
+  "nom": "Cabillaud épicé au lait de coco",
   "temps": "25 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/cotes-de-porc-aux-pommes-730",
+  "url": "https://www.demotivateur.fr/food/recette/cabillaud-epice-au-lait-de-coco-2650",
   "portions": 4,
   "ingredients": [
-   "4 côtes de porc",
-   "2 pommes",
-   "100 g de crème épaisse",
-   "30 g de beurre",
-   "3 c. à soupe de Calvados",
-   "2 c. à soupe de gelée de groseilles",
-   "2 c. à soupe d'huile",
-   "2 c. à soupe de curry en poudre",
-   "1 pointe de piment de Cayenne",
-   "½ c. à café de sel"
+   "4 pavés de cabillaud",
+   "1 c. à café de paprika",
+   "1 c. à café de flocons de piment",
+   "1 gousse d'ail",
+   "50 ml d'huile d'olive",
+   "1 noix de beurre",
+   "1 oignon",
+   "1 citron vert",
+   "200 ml de lait de coco",
+   "1/2 botte de coriandre"
   ]
  },
  "plats_recents": [
+  "Cabillaud épicé au lait de coco",
   "Côtes de porc aux pommes",
   "Gratin de gnocchis au potimarron",
   "Poulet sauce moutarde",
@@ -50,31 +44,9 @@
   "Poulet aux champignons et à la crème",
   "Gratin de chou-fleur à la béchamel",
   "Chili con carne express",
-  "Risotto aux champignons et parmesan",
-  "Papillotes de saumon aux légumes d'hiver"
+  "Risotto aux champignons et parmesan"
  ],
  "menu": [
-  {
-   "date": "2026-12-06",
-   "nom": "Côtes de porc aux pommes",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/cotes-de-porc-aux-pommes-730",
-   "portions": 4,
-   "ingredients": [
-    "4 côtes de porc",
-    "2 pommes",
-    "100 g de crème épaisse",
-    "30 g de beurre",
-    "3 c. à soupe de Calvados",
-    "2 c. à soupe de gelée de groseilles",
-    "2 c. à soupe d'huile",
-    "2 c. à soupe de curry en poudre",
-    "1 pointe de piment de Cayenne",
-    "½ c. à café de sel"
-   ]
-  },
   {
    "date": "2026-12-07",
    "nom": "Cabillaud épicé au lait de coco",
@@ -111,24 +83,108 @@
     "8 œufs",
     "Sel, poivre"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "nom": "Poulet au curry et patates douces",
+   "temps": "35 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/poulet-au-curry-et-patates-douces-595",
+   "portions": 4,
+   "ingredients": [
+    "200 g de patate douce",
+    "200 g de filet de poulet",
+    "1 boîte de tomates concassées",
+    "1 oignon",
+    "40 cl de lait de coco",
+    "Huile végétale",
+    "1 c. à soupe de curry en poudre",
+    "1 c. à café de gingembre",
+    "Persil",
+    "350 g de riz",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "nom": "Velouté d'hiver poireaux et pommes de terre",
+   "temps": "40 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/veloute-d-hiver-aux-poireaux-et-pommes-de-terre-2524",
+   "portions": 4,
+   "ingredients": [
+    "4 blancs de poireaux",
+    "3 grosses pommes de terre",
+    "2 branches de céleri",
+    "1 oignon",
+    "3 gousses d'ail",
+    "1 l de bouillon de légumes",
+    "15 cl de crème fraîche",
+    "Huile d'olive",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "nom": "Endives au jambon",
+   "temps": "40 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/endives-au-jambon-1585",
+   "portions": 4,
+   "ingredients": [
+    "8 endives",
+    "70 g de beurre",
+    "1 pincée de sucre",
+    "1,5 l de bouillon de légumes",
+    "50 g de farine",
+    "750 ml de lait entier",
+    "250 ml de crème liquide",
+    "1 jaune d'œuf",
+    "200 g de parmesan râpé",
+    "8 fines tranches de jambon blanc",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "nom": "Bavette à l'échalote et à l'estragon",
+   "temps": "",
+   "difficulte": "Facile",
+   "source": "jardiner-malin.fr",
+   "url": "https://www.jardiner-malin.fr/recettes/bavette-echalote.html",
+   "portions": 4,
+   "ingredients": [
+    "10 échalotes",
+    "4 steaks dans la bavette de 150 g",
+    "1 botte d'estragon frais",
+    "80 g de beurre",
+    "4 c. à soupe d'huile de tournesol",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "nom": "Croque-monsieur façon raclette",
+   "temps": "15 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/croque-monsieur-facon-raclette-3044",
+   "portions": 2,
+   "ingredients": [
+    "4 tranches de pain de mie",
+    "4 tranches de fromage à raclette",
+    "2 tranches de jambon blanc (ou bacon grillé)",
+    "1 petit oignon rouge",
+    "1 c. à café de moutarde",
+    "Beurre"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-06",
-   "debut": "10:00",
-   "fin": "11:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
-   "date": "2026-12-06",
-   "debut": "12:45",
-   "fin": "18:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
   {
    "date": "2026-12-07",
    "debut": "17:00",
@@ -138,6 +194,13 @@
   },
   {
    "date": "2026-12-07",
+   "debut": "19:15",
+   "fin": "23:00",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-08",
    "debut": "19:15",
    "fin": "23:00",
    "nom": "CGR",
@@ -181,6 +244,20 @@
   {
    "date": "2026-12-12",
    "debut": "13:00",
+   "fin": "18:30",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-13",
+   "debut": "10:00",
+   "fin": "11:30",
+   "nom": "CGR",
+   "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-13",
+   "debut": "12:45",
    "fin": "18:30",
    "nom": "CGR",
    "qui": "Lisa"
