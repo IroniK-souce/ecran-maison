@@ -1,29 +1,25 @@
 {
- "date": "2026-12-07",
- "maj": "06:18",
+ "date": "2026-12-08",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Cabillaud épicé au lait de coco",
-  "temps": "25 min",
+  "nom": "Omelette aux champignons",
+  "temps": "15 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/cabillaud-epice-au-lait-de-coco-2650",
+  "url": "https://www.demotivateur.fr/food/recette/omelette-aux-champignons-2253",
   "portions": 4,
   "ingredients": [
-   "4 pavés de cabillaud",
-   "1 c. à café de paprika",
-   "1 c. à café de flocons de piment",
+   "400 g de champignons variés",
+   "30 g de beurre",
    "1 gousse d'ail",
-   "50 ml d'huile d'olive",
-   "1 noix de beurre",
-   "1 oignon",
-   "1 citron vert",
-   "200 ml de lait de coco",
-   "1/2 botte de coriandre"
+   "8 œufs",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Omelette aux champignons",
   "Cabillaud épicé au lait de coco",
   "Côtes de porc aux pommes",
   "Gratin de gnocchis au potimarron",
@@ -43,31 +39,9 @@
   "Gratin de pâtes au thon et sauce tomate",
   "Poulet aux champignons et à la crème",
   "Gratin de chou-fleur à la béchamel",
-  "Chili con carne express",
-  "Risotto aux champignons et parmesan"
+  "Chili con carne express"
  ],
  "menu": [
-  {
-   "date": "2026-12-07",
-   "nom": "Cabillaud épicé au lait de coco",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/cabillaud-epice-au-lait-de-coco-2650",
-   "portions": 4,
-   "ingredients": [
-    "4 pavés de cabillaud",
-    "1 c. à café de paprika",
-    "1 c. à café de flocons de piment",
-    "1 gousse d'ail",
-    "50 ml d'huile d'olive",
-    "1 noix de beurre",
-    "1 oignon",
-    "1 citron vert",
-    "200 ml de lait de coco",
-    "1/2 botte de coriandre"
-   ]
-  },
   {
    "date": "2026-12-08",
    "nom": "Omelette aux champignons",
@@ -186,23 +160,9 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-07",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
-   "date": "2026-12-07",
-   "debut": "19:15",
-   "fin": "23:00",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
    "date": "2026-12-08",
-   "debut": "19:15",
-   "fin": "23:00",
+   "debut": "18:00",
+   "fin": "22:00",
    "nom": "CGR",
    "qui": "Lisa"
   },
@@ -261,6 +221,13 @@
    "fin": "18:30",
    "nom": "CGR",
    "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-14",
+   "debut": "17:00",
+   "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
   }
  ]
 }
