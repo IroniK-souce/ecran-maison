@@ -1,24 +1,31 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Omelette aux champignons",
-  "temps": "15 min",
+  "nom": "Poulet au curry et patates douces",
+  "temps": "35 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/omelette-aux-champignons-2253",
+  "url": "https://www.demotivateur.fr/food/recette/poulet-au-curry-et-patates-douces-595",
   "portions": 4,
   "ingredients": [
-   "400 g de champignons variés",
-   "30 g de beurre",
-   "1 gousse d'ail",
-   "8 œufs",
+   "200 g de patate douce",
+   "200 g de filet de poulet",
+   "1 boîte de tomates concassées",
+   "1 oignon",
+   "40 cl de lait de coco",
+   "Huile végétale",
+   "1 c. à soupe de curry en poudre",
+   "1 c. à café de gingembre",
+   "Persil",
+   "350 g de riz",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Poulet au curry et patates douces",
   "Omelette aux champignons",
   "Cabillaud épicé au lait de coco",
   "Côtes de porc aux pommes",
@@ -38,26 +45,9 @@
   "Dahl de lentilles corail au lait de coco",
   "Gratin de pâtes au thon et sauce tomate",
   "Poulet aux champignons et à la crème",
-  "Gratin de chou-fleur à la béchamel",
-  "Chili con carne express"
+  "Gratin de chou-fleur à la béchamel"
  ],
  "menu": [
-  {
-   "date": "2026-12-08",
-   "nom": "Omelette aux champignons",
-   "temps": "15 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/omelette-aux-champignons-2253",
-   "portions": 4,
-   "ingredients": [
-    "400 g de champignons variés",
-    "30 g de beurre",
-    "1 gousse d'ail",
-    "8 œufs",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-09",
    "nom": "Poulet au curry et patates douces",
@@ -159,13 +149,6 @@
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-08",
-   "debut": "18:00",
-   "fin": "22:00",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
   {
    "date": "2026-12-09",
    "debut": "09:00",
