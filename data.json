@@ -1,30 +1,29 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Poulet au curry et patates douces",
-  "temps": "35 min",
+  "nom": "Velouté d'hiver poireaux et pommes de terre",
+  "temps": "40 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/poulet-au-curry-et-patates-douces-595",
+  "url": "https://www.demotivateur.fr/food/recette/veloute-d-hiver-aux-poireaux-et-pommes-de-terre-2524",
   "portions": 4,
   "ingredients": [
-   "200 g de patate douce",
-   "200 g de filet de poulet",
-   "1 boîte de tomates concassées",
+   "4 blancs de poireaux",
+   "3 grosses pommes de terre",
+   "2 branches de céleri",
    "1 oignon",
-   "40 cl de lait de coco",
-   "Huile végétale",
-   "1 c. à soupe de curry en poudre",
-   "1 c. à café de gingembre",
-   "Persil",
-   "350 g de riz",
+   "3 gousses d'ail",
+   "1 l de bouillon de légumes",
+   "15 cl de crème fraîche",
+   "Huile d'olive",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Velouté d'hiver poireaux et pommes de terre",
   "Poulet au curry et patates douces",
   "Omelette aux champignons",
   "Cabillaud épicé au lait de coco",
@@ -44,32 +43,9 @@
   "Filet mignon de porc moutarde-miel et pommes caramélisées",
   "Dahl de lentilles corail au lait de coco",
   "Gratin de pâtes au thon et sauce tomate",
-  "Poulet aux champignons et à la crème",
-  "Gratin de chou-fleur à la béchamel"
+  "Poulet aux champignons et à la crème"
  ],
  "menu": [
-  {
-   "date": "2026-12-09",
-   "nom": "Poulet au curry et patates douces",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/poulet-au-curry-et-patates-douces-595",
-   "portions": 4,
-   "ingredients": [
-    "200 g de patate douce",
-    "200 g de filet de poulet",
-    "1 boîte de tomates concassées",
-    "1 oignon",
-    "40 cl de lait de coco",
-    "Huile végétale",
-    "1 c. à soupe de curry en poudre",
-    "1 c. à café de gingembre",
-    "Persil",
-    "350 g de riz",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-10",
    "nom": "Velouté d'hiver poireaux et pommes de terre",
@@ -150,11 +126,11 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-09",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
+   "date": "2026-12-10",
+   "debut": "15:00",
+   "fin": "18:00",
+   "nom": "CGR",
+   "qui": "Lisa"
   },
   {
    "date": "2026-12-10",
@@ -211,6 +187,20 @@
    "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-16",
+   "debut": "09:00",
+   "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-16",
+   "debut": "19:00",
+   "fin": "23:00",
+   "nom": "CGR",
+   "qui": "Lisa"
   }
  ]
 }
