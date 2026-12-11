@@ -1,28 +1,31 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Velouté d'hiver poireaux et pommes de terre",
+  "nom": "Endives au jambon",
   "temps": "40 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/veloute-d-hiver-aux-poireaux-et-pommes-de-terre-2524",
+  "url": "https://www.demotivateur.fr/food/recette/endives-au-jambon-1585",
   "portions": 4,
   "ingredients": [
-   "4 blancs de poireaux",
-   "3 grosses pommes de terre",
-   "2 branches de céleri",
-   "1 oignon",
-   "3 gousses d'ail",
-   "1 l de bouillon de légumes",
-   "15 cl de crème fraîche",
-   "Huile d'olive",
+   "8 endives",
+   "70 g de beurre",
+   "1 pincée de sucre",
+   "1,5 l de bouillon de légumes",
+   "50 g de farine",
+   "750 ml de lait entier",
+   "250 ml de crème liquide",
+   "1 jaune d'œuf",
+   "200 g de parmesan râpé",
+   "8 fines tranches de jambon blanc",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Endives au jambon",
   "Velouté d'hiver poireaux et pommes de terre",
   "Poulet au curry et patates douces",
   "Omelette aux champignons",
@@ -42,30 +45,9 @@
   "Gnocchis tomate mozzarella",
   "Filet mignon de porc moutarde-miel et pommes caramélisées",
   "Dahl de lentilles corail au lait de coco",
-  "Gratin de pâtes au thon et sauce tomate",
-  "Poulet aux champignons et à la crème"
+  "Gratin de pâtes au thon et sauce tomate"
  ],
  "menu": [
-  {
-   "date": "2026-12-10",
-   "nom": "Velouté d'hiver poireaux et pommes de terre",
-   "temps": "40 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/veloute-d-hiver-aux-poireaux-et-pommes-de-terre-2524",
-   "portions": 4,
-   "ingredients": [
-    "4 blancs de poireaux",
-    "3 grosses pommes de terre",
-    "2 branches de céleri",
-    "1 oignon",
-    "3 gousses d'ail",
-    "1 l de bouillon de légumes",
-    "15 cl de crème fraîche",
-    "Huile d'olive",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-11",
    "nom": "Endives au jambon",
@@ -125,20 +107,6 @@
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-10",
-   "debut": "15:00",
-   "fin": "18:00",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
-   "date": "2026-12-10",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
   {
    "date": "2026-12-11",
    "debut": "09:00",
@@ -201,6 +169,13 @@
    "fin": "23:00",
    "nom": "CGR",
    "qui": "Lisa"
+  },
+  {
+   "date": "2026-12-17",
+   "debut": "17:00",
+   "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
   }
  ]
 }
