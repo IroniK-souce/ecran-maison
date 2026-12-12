@@ -1,30 +1,26 @@
 {
- "date": "2026-12-11",
- "maj": "06:17",
+ "date": "2026-12-12",
+ "maj": "06:18",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Endives au jambon",
-  "temps": "40 min",
+  "nom": "Bavette à l'échalote et à l'estragon",
+  "temps": "",
   "difficulte": "Facile",
-  "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/endives-au-jambon-1585",
+  "source": "jardiner-malin.fr",
+  "url": "https://www.jardiner-malin.fr/recettes/bavette-echalote.html",
   "portions": 4,
   "ingredients": [
-   "8 endives",
-   "70 g de beurre",
-   "1 pincée de sucre",
-   "1,5 l de bouillon de légumes",
-   "50 g de farine",
-   "750 ml de lait entier",
-   "250 ml de crème liquide",
-   "1 jaune d'œuf",
-   "200 g de parmesan râpé",
-   "8 fines tranches de jambon blanc",
+   "10 échalotes",
+   "4 steaks dans la bavette de 150 g",
+   "1 botte d'estragon frais",
+   "80 g de beurre",
+   "4 c. à soupe d'huile de tournesol",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Bavette à l'échalote et à l'estragon",
   "Endives au jambon",
   "Velouté d'hiver poireaux et pommes de terre",
   "Poulet au curry et patates douces",
@@ -44,32 +40,9 @@
   "Boulettes de bœuf, sauce tomate et poivrons",
   "Gnocchis tomate mozzarella",
   "Filet mignon de porc moutarde-miel et pommes caramélisées",
-  "Dahl de lentilles corail au lait de coco",
-  "Gratin de pâtes au thon et sauce tomate"
+  "Dahl de lentilles corail au lait de coco"
  ],
  "menu": [
-  {
-   "date": "2026-12-11",
-   "nom": "Endives au jambon",
-   "temps": "40 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/endives-au-jambon-1585",
-   "portions": 4,
-   "ingredients": [
-    "8 endives",
-    "70 g de beurre",
-    "1 pincée de sucre",
-    "1,5 l de bouillon de légumes",
-    "50 g de farine",
-    "750 ml de lait entier",
-    "250 ml de crème liquide",
-    "1 jaune d'œuf",
-    "200 g de parmesan râpé",
-    "8 fines tranches de jambon blanc",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-12",
    "nom": "Bavette à l'échalote et à l'estragon",
@@ -103,17 +76,102 @@
     "1 c. à café de moutarde",
     "Beurre"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "nom": "Salade tiède de lentilles au chèvre et noix",
+   "temps": "20 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/salade-tiede-de-lentilles-au-chevre-et-noix-3097",
+   "portions": 4,
+   "ingredients": [
+    "200 g de lentilles vertes",
+    "100 g de fromage de chèvre",
+    "50 g de cerneaux de noix",
+    "1 échalote",
+    "2 c. à soupe d'huile d'olive",
+    "1 c. à soupe de vinaigre de cidre",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "nom": "Poulet aux champignons et à la crème",
+   "temps": "35 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/poulet-aux-champignons-et-a-la-creme-2566",
+   "portions": 4,
+   "ingredients": [
+    "1 oignon",
+    "Huile d'olive",
+    "4 blancs de poulet",
+    "250 g de champignons de Paris",
+    "10 cl de vin blanc",
+    "20 cl de crème fraîche entière",
+    "1 c. à soupe de moutarde",
+    "Poivre",
+    "1/2 botte de persil"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "nom": "Poisson pané",
+   "temps": "15 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/poisson-pane-625",
+   "portions": 2,
+   "ingredients": [
+    "2 filets de poisson (cabillaud, merlu, dorade)",
+    "4 c. à soupe de farine",
+    "4 c. à soupe de chapelure",
+    "2 œufs",
+    "1 noix de beurre",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "nom": "Pâtes à la crème de potimarron",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/pates-a-la-creme-de-potimarron-1610",
+   "portions": 2,
+   "ingredients": [
+    "1 potimarron",
+    "1 oignon",
+    "2 gousses d'ail",
+    "4 c. à soupe de crème fraîche épaisse",
+    "40 cl de crème liquide",
+    "1 c. à café de curcuma",
+    "400 g de pâtes",
+    "200 g de parmesan",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "nom": "Gratin de gnocchis au reblochon et lard fumé",
+   "temps": "30 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/gratin-de-gnocchis-au-reblochon-et-lard-fume-la-recette-facile-et-hivernale-prete-en-30-minutes-46537",
+   "portions": 4,
+   "ingredients": [
+    "600 g de gnocchis",
+    "1 reblochon",
+    "150 g de lardons fumés",
+    "20 cl de crème fraîche",
+    "1 oignon",
+    "Poivre"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-11",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
   {
    "date": "2026-12-12",
    "debut": "09:00",
@@ -176,6 +234,20 @@
    "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-18",
+   "debut": "09:00",
+   "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-18",
+   "debut": "19:00",
+   "fin": "21:30",
+   "nom": "CGR",
+   "qui": "Lisa"
   }
  ]
 }
