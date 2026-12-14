@@ -1,25 +1,27 @@
 {
- "date": "2026-12-13",
- "maj": "06:18",
+ "date": "2026-12-14",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Croque-monsieur façon raclette",
-  "temps": "15 min",
+  "nom": "Salade tiède de lentilles au chèvre et noix",
+  "temps": "20 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/croque-monsieur-facon-raclette-3044",
-  "portions": 2,
+  "url": "https://www.demotivateur.fr/food/recette/salade-tiede-de-lentilles-au-chevre-et-noix-3097",
+  "portions": 4,
   "ingredients": [
-   "4 tranches de pain de mie",
-   "4 tranches de fromage à raclette",
-   "2 tranches de jambon blanc (ou bacon grillé)",
-   "1 petit oignon rouge",
-   "1 c. à café de moutarde",
-   "Beurre"
+   "200 g de lentilles vertes",
+   "100 g de fromage de chèvre",
+   "50 g de cerneaux de noix",
+   "1 échalote",
+   "2 c. à soupe d'huile d'olive",
+   "1 c. à soupe de vinaigre de cidre",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Salade tiède de lentilles au chèvre et noix",
   "Croque-monsieur façon raclette",
   "Bavette à l'échalote et à l'estragon",
   "Endives au jambon",
@@ -39,27 +41,9 @@
   "Pâtes aux poireaux et sauce au bleu",
   "Cabillaud en croûte de chorizo",
   "Boulettes de bœuf, sauce tomate et poivrons",
-  "Gnocchis tomate mozzarella",
-  "Filet mignon de porc moutarde-miel et pommes caramélisées"
+  "Gnocchis tomate mozzarella"
  ],
  "menu": [
-  {
-   "date": "2026-12-13",
-   "nom": "Croque-monsieur façon raclette",
-   "temps": "15 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/croque-monsieur-facon-raclette-3044",
-   "portions": 2,
-   "ingredients": [
-    "4 tranches de pain de mie",
-    "4 tranches de fromage à raclette",
-    "2 tranches de jambon blanc (ou bacon grillé)",
-    "1 petit oignon rouge",
-    "1 c. à café de moutarde",
-    "Beurre"
-   ]
-  },
   {
    "date": "2026-12-14",
    "nom": "Salade tiède de lentilles au chèvre et noix",
@@ -155,20 +139,6 @@
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-13",
-   "debut": "10:00",
-   "fin": "11:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
-   "date": "2026-12-13",
-   "debut": "12:45",
-   "fin": "18:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
   {
    "date": "2026-12-14",
    "debut": "17:00",
