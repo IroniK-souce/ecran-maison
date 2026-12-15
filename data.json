@@ -1,26 +1,29 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Salade tiède de lentilles au chèvre et noix",
-  "temps": "20 min",
+  "nom": "Poulet aux champignons et à la crème",
+  "temps": "35 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/salade-tiede-de-lentilles-au-chevre-et-noix-3097",
+  "url": "https://www.demotivateur.fr/food/recette/poulet-aux-champignons-et-a-la-creme-2566",
   "portions": 4,
   "ingredients": [
-   "200 g de lentilles vertes",
-   "100 g de fromage de chèvre",
-   "50 g de cerneaux de noix",
-   "1 échalote",
-   "2 c. à soupe d'huile d'olive",
-   "1 c. à soupe de vinaigre de cidre",
-   "Sel, poivre"
+   "1 oignon",
+   "Huile d'olive",
+   "4 blancs de poulet",
+   "250 g de champignons de Paris",
+   "10 cl de vin blanc",
+   "20 cl de crème fraîche entière",
+   "1 c. à soupe de moutarde",
+   "Poivre",
+   "1/2 botte de persil"
   ]
  },
  "plats_recents": [
+  "Poulet aux champignons et à la crème",
   "Salade tiède de lentilles au chèvre et noix",
   "Croque-monsieur façon raclette",
   "Bavette à l'échalote et à l'estragon",
@@ -40,28 +43,9 @@
   "Coquillettes crémeuses au poulet et à la tomate",
   "Pâtes aux poireaux et sauce au bleu",
   "Cabillaud en croûte de chorizo",
-  "Boulettes de bœuf, sauce tomate et poivrons",
-  "Gnocchis tomate mozzarella"
+  "Boulettes de bœuf, sauce tomate et poivrons"
  ],
  "menu": [
-  {
-   "date": "2026-12-14",
-   "nom": "Salade tiède de lentilles au chèvre et noix",
-   "temps": "20 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/salade-tiede-de-lentilles-au-chevre-et-noix-3097",
-   "portions": 4,
-   "ingredients": [
-    "200 g de lentilles vertes",
-    "100 g de fromage de chèvre",
-    "50 g de cerneaux de noix",
-    "1 échalote",
-    "2 c. à soupe d'huile d'olive",
-    "1 c. à soupe de vinaigre de cidre",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-15",
    "nom": "Poulet aux champignons et à la crème",
@@ -140,13 +124,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-14",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-16",
    "debut": "09:00",
    "fin": "17:00",
@@ -185,6 +162,13 @@
    "date": "2026-12-19",
    "debut": "09:00",
    "fin": "16:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-21",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
