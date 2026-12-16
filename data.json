@@ -1,28 +1,26 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Poulet aux champignons et à la crème",
-  "temps": "35 min",
+  "nom": "Poisson pané",
+  "temps": "15 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/poulet-aux-champignons-et-a-la-creme-2566",
-  "portions": 4,
+  "url": "https://www.demotivateur.fr/food/recette/poisson-pane-625",
+  "portions": 2,
   "ingredients": [
-   "1 oignon",
-   "Huile d'olive",
-   "4 blancs de poulet",
-   "250 g de champignons de Paris",
-   "10 cl de vin blanc",
-   "20 cl de crème fraîche entière",
-   "1 c. à soupe de moutarde",
-   "Poivre",
-   "1/2 botte de persil"
+   "2 filets de poisson (cabillaud, merlu, dorade)",
+   "4 c. à soupe de farine",
+   "4 c. à soupe de chapelure",
+   "2 œufs",
+   "1 noix de beurre",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Poisson pané",
   "Poulet aux champignons et à la crème",
   "Salade tiède de lentilles au chèvre et noix",
   "Croque-monsieur façon raclette",
@@ -42,30 +40,9 @@
   "Blanquette de légumes d'hiver",
   "Coquillettes crémeuses au poulet et à la tomate",
   "Pâtes aux poireaux et sauce au bleu",
-  "Cabillaud en croûte de chorizo",
-  "Boulettes de bœuf, sauce tomate et poivrons"
+  "Cabillaud en croûte de chorizo"
  ],
  "menu": [
-  {
-   "date": "2026-12-15",
-   "nom": "Poulet aux champignons et à la crème",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/poulet-aux-champignons-et-a-la-creme-2566",
-   "portions": 4,
-   "ingredients": [
-    "1 oignon",
-    "Huile d'olive",
-    "4 blancs de poulet",
-    "250 g de champignons de Paris",
-    "10 cl de vin blanc",
-    "20 cl de crème fraîche entière",
-    "1 c. à soupe de moutarde",
-    "Poivre",
-    "1/2 botte de persil"
-   ]
-  },
   {
    "date": "2026-12-16",
    "nom": "Poisson pané",
