@@ -1,25 +1,29 @@
 {
- "date": "2026-12-16",
- "maj": "06:17",
+ "date": "2026-12-17",
+ "maj": "06:18",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Poisson pané",
-  "temps": "15 min",
+  "nom": "Pâtes à la crème de potimarron",
+  "temps": "25 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/poisson-pane-625",
+  "url": "https://www.demotivateur.fr/food/recette/pates-a-la-creme-de-potimarron-1610",
   "portions": 2,
   "ingredients": [
-   "2 filets de poisson (cabillaud, merlu, dorade)",
-   "4 c. à soupe de farine",
-   "4 c. à soupe de chapelure",
-   "2 œufs",
-   "1 noix de beurre",
+   "1 potimarron",
+   "1 oignon",
+   "2 gousses d'ail",
+   "4 c. à soupe de crème fraîche épaisse",
+   "40 cl de crème liquide",
+   "1 c. à café de curcuma",
+   "400 g de pâtes",
+   "200 g de parmesan",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Pâtes à la crème de potimarron",
   "Poisson pané",
   "Poulet aux champignons et à la crème",
   "Salade tiède de lentilles au chèvre et noix",
@@ -39,27 +43,9 @@
   "Saucisses aux lentilles",
   "Blanquette de légumes d'hiver",
   "Coquillettes crémeuses au poulet et à la tomate",
-  "Pâtes aux poireaux et sauce au bleu",
-  "Cabillaud en croûte de chorizo"
+  "Pâtes aux poireaux et sauce au bleu"
  ],
  "menu": [
-  {
-   "date": "2026-12-16",
-   "nom": "Poisson pané",
-   "temps": "15 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/poisson-pane-625",
-   "portions": 2,
-   "ingredients": [
-    "2 filets de poisson (cabillaud, merlu, dorade)",
-    "4 c. à soupe de farine",
-    "4 c. à soupe de chapelure",
-    "2 œufs",
-    "1 noix de beurre",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-17",
    "nom": "Pâtes à la crème de potimarron",
@@ -96,24 +82,104 @@
     "1 oignon",
     "Poivre"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "nom": "Cuisses de poulet rôti, champignons et marrons",
+   "temps": "35 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/cuisses-de-poulet-roti-champignons-et-marrons-1019",
+   "portions": 3,
+   "ingredients": [
+    "3 cuisses de poulet",
+    "400 g de champignons",
+    "200 g de marrons",
+    "15 cl de crème fraîche",
+    "10 cl de bouillon de volaille",
+    "Huile d'olive",
+    "2 échalotes",
+    "Persil",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "nom": "Pâtes aux poires, noix et gorgonzola",
+   "temps": "30 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/pates-aux-poires-noix-et-gorgonzola-2133",
+   "portions": 4,
+   "ingredients": [
+    "400 g de pâtes",
+    "2 échalotes",
+    "Huile d'olive",
+    "2 poires",
+    "1 c. à café de sucre en poudre",
+    "100 ml de vinaigre balsamique",
+    "70 ml de bouillon de légumes",
+    "150 ml de crème liquide entière",
+    "100 g de cerneaux de noix",
+    "150 g de gorgonzola",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "nom": "Rôti de bœuf au four",
+   "temps": "40 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/roti-de-boeuf-au-four-cuisson-facile-et-rapide-2452",
+   "portions": 4,
+   "ingredients": [
+    "800 g de rôti de bœuf",
+    "2 c. à soupe d'huile neutre",
+    "3 gousses d'ail",
+    "1 branche de thym",
+    "1 branche de romarin",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "nom": "Truites meunière",
+   "temps": "20 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette-truites-ou-merlans-meuniere-12346",
+   "portions": 4,
+   "ingredients": [
+    "4 truites",
+    "Farine",
+    "Beurre",
+    "2 gousses d'ail",
+    "1 citron",
+    "Persil"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "nom": "Soupe à l'oignon gratinée",
+   "temps": "45 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/soupe-a-l-oignon-facile-2238",
+   "portions": 4,
+   "ingredients": [
+    "5 gros oignons",
+    "30 g de beurre",
+    "1 c. à soupe de farine",
+    "1 l de bouillon de volaille chaud",
+    "4 tranches épaisses de pain de campagne",
+    "100 g de fromage râpé (comté)",
+    "Poivre"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-16",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
-   "date": "2026-12-16",
-   "debut": "19:00",
-   "fin": "23:00",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
   {
    "date": "2026-12-17",
    "debut": "17:00",
@@ -146,6 +212,13 @@
    "date": "2026-12-21",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-23",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
