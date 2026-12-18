@@ -1,28 +1,26 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "maj": "06:18",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Pâtes à la crème de potimarron",
-  "temps": "25 min",
+  "nom": "Gratin de gnocchis au reblochon et lard fumé",
+  "temps": "30 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/pates-a-la-creme-de-potimarron-1610",
-  "portions": 2,
+  "url": "https://www.demotivateur.fr/food/gratin-de-gnocchis-au-reblochon-et-lard-fume-la-recette-facile-et-hivernale-prete-en-30-minutes-46537",
+  "portions": 4,
   "ingredients": [
-   "1 potimarron",
+   "600 g de gnocchis",
+   "1 reblochon",
+   "150 g de lardons fumés",
+   "20 cl de crème fraîche",
    "1 oignon",
-   "2 gousses d'ail",
-   "4 c. à soupe de crème fraîche épaisse",
-   "40 cl de crème liquide",
-   "1 c. à café de curcuma",
-   "400 g de pâtes",
-   "200 g de parmesan",
-   "Sel, poivre"
+   "Poivre"
   ]
  },
  "plats_recents": [
+  "Gratin de gnocchis au reblochon et lard fumé",
   "Pâtes à la crème de potimarron",
   "Poisson pané",
   "Poulet aux champignons et à la crème",
@@ -42,30 +40,9 @@
   "Saumon à la crème et au pesto",
   "Saucisses aux lentilles",
   "Blanquette de légumes d'hiver",
-  "Coquillettes crémeuses au poulet et à la tomate",
-  "Pâtes aux poireaux et sauce au bleu"
+  "Coquillettes crémeuses au poulet et à la tomate"
  ],
  "menu": [
-  {
-   "date": "2026-12-17",
-   "nom": "Pâtes à la crème de potimarron",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/pates-a-la-creme-de-potimarron-1610",
-   "portions": 2,
-   "ingredients": [
-    "1 potimarron",
-    "1 oignon",
-    "2 gousses d'ail",
-    "4 c. à soupe de crème fraîche épaisse",
-    "40 cl de crème liquide",
-    "1 c. à café de curcuma",
-    "400 g de pâtes",
-    "200 g de parmesan",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-18",
    "nom": "Gratin de gnocchis au reblochon et lard fumé",
@@ -181,13 +158,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-17",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-18",
    "debut": "09:00",
    "fin": "17:00",
@@ -219,6 +189,13 @@
    "date": "2026-12-23",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-24",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
