@@ -1,25 +1,29 @@
 {
- "date": "2026-12-18",
- "maj": "06:18",
+ "date": "2026-12-19",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Gratin de gnocchis au reblochon et lard fumé",
-  "temps": "30 min",
+  "nom": "Cuisses de poulet rôti, champignons et marrons",
+  "temps": "35 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/gratin-de-gnocchis-au-reblochon-et-lard-fume-la-recette-facile-et-hivernale-prete-en-30-minutes-46537",
-  "portions": 4,
+  "url": "https://www.demotivateur.fr/food/recette/cuisses-de-poulet-roti-champignons-et-marrons-1019",
+  "portions": 3,
   "ingredients": [
-   "600 g de gnocchis",
-   "1 reblochon",
-   "150 g de lardons fumés",
-   "20 cl de crème fraîche",
-   "1 oignon",
-   "Poivre"
+   "3 cuisses de poulet",
+   "400 g de champignons",
+   "200 g de marrons",
+   "15 cl de crème fraîche",
+   "10 cl de bouillon de volaille",
+   "Huile d'olive",
+   "2 échalotes",
+   "Persil",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Cuisses de poulet rôti, champignons et marrons",
   "Gratin de gnocchis au reblochon et lard fumé",
   "Pâtes à la crème de potimarron",
   "Poisson pané",
@@ -39,27 +43,9 @@
   "Gratin de pâtes à la viande hachée",
   "Saumon à la crème et au pesto",
   "Saucisses aux lentilles",
-  "Blanquette de légumes d'hiver",
-  "Coquillettes crémeuses au poulet et à la tomate"
+  "Blanquette de légumes d'hiver"
  ],
  "menu": [
-  {
-   "date": "2026-12-18",
-   "nom": "Gratin de gnocchis au reblochon et lard fumé",
-   "temps": "30 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/gratin-de-gnocchis-au-reblochon-et-lard-fume-la-recette-facile-et-hivernale-prete-en-30-minutes-46537",
-   "portions": 4,
-   "ingredients": [
-    "600 g de gnocchis",
-    "1 reblochon",
-    "150 g de lardons fumés",
-    "20 cl de crème fraîche",
-    "1 oignon",
-    "Poivre"
-   ]
-  },
   {
    "date": "2026-12-19",
    "nom": "Cuisses de poulet rôti, champignons et marrons",
@@ -158,20 +144,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-18",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
-   "date": "2026-12-18",
-   "debut": "19:00",
-   "fin": "21:30",
-   "nom": "CGR",
-   "qui": "Lisa"
-  },
-  {
    "date": "2026-12-19",
    "debut": "09:00",
    "fin": "16:00",
@@ -196,6 +168,13 @@
    "date": "2026-12-24",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-25",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
