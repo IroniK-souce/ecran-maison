@@ -1,28 +1,31 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Cuisses de poulet rôti, champignons et marrons",
-  "temps": "35 min",
+  "nom": "Pâtes aux poires, noix et gorgonzola",
+  "temps": "30 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/cuisses-de-poulet-roti-champignons-et-marrons-1019",
-  "portions": 3,
+  "url": "https://www.demotivateur.fr/food/recette/pates-aux-poires-noix-et-gorgonzola-2133",
+  "portions": 4,
   "ingredients": [
-   "3 cuisses de poulet",
-   "400 g de champignons",
-   "200 g de marrons",
-   "15 cl de crème fraîche",
-   "10 cl de bouillon de volaille",
-   "Huile d'olive",
+   "400 g de pâtes",
    "2 échalotes",
-   "Persil",
+   "Huile d'olive",
+   "2 poires",
+   "1 c. à café de sucre en poudre",
+   "100 ml de vinaigre balsamique",
+   "70 ml de bouillon de légumes",
+   "150 ml de crème liquide entière",
+   "100 g de cerneaux de noix",
+   "150 g de gorgonzola",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Pâtes aux poires, noix et gorgonzola",
   "Cuisses de poulet rôti, champignons et marrons",
   "Gratin de gnocchis au reblochon et lard fumé",
   "Pâtes à la crème de potimarron",
@@ -42,30 +45,9 @@
   "Tarte fine aux poireaux et chèvre frais",
   "Gratin de pâtes à la viande hachée",
   "Saumon à la crème et au pesto",
-  "Saucisses aux lentilles",
-  "Blanquette de légumes d'hiver"
+  "Saucisses aux lentilles"
  ],
  "menu": [
-  {
-   "date": "2026-12-19",
-   "nom": "Cuisses de poulet rôti, champignons et marrons",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/cuisses-de-poulet-roti-champignons-et-marrons-1019",
-   "portions": 3,
-   "ingredients": [
-    "3 cuisses de poulet",
-    "400 g de champignons",
-    "200 g de marrons",
-    "15 cl de crème fraîche",
-    "10 cl de bouillon de volaille",
-    "Huile d'olive",
-    "2 échalotes",
-    "Persil",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-20",
    "nom": "Pâtes aux poires, noix et gorgonzola",
@@ -144,13 +126,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-19",
-   "debut": "09:00",
-   "fin": "16:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-21",
    "debut": "17:00",
    "fin": "23:00",
@@ -175,6 +150,13 @@
    "date": "2026-12-25",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-26",
+   "debut": "09:00",
+   "fin": "16:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
