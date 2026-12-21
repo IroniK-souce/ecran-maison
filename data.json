@@ -1,30 +1,26 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Pâtes aux poires, noix et gorgonzola",
-  "temps": "30 min",
+  "nom": "Rôti de bœuf au four",
+  "temps": "40 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/pates-aux-poires-noix-et-gorgonzola-2133",
+  "url": "https://www.demotivateur.fr/food/recette/roti-de-boeuf-au-four-cuisson-facile-et-rapide-2452",
   "portions": 4,
   "ingredients": [
-   "400 g de pâtes",
-   "2 échalotes",
-   "Huile d'olive",
-   "2 poires",
-   "1 c. à café de sucre en poudre",
-   "100 ml de vinaigre balsamique",
-   "70 ml de bouillon de légumes",
-   "150 ml de crème liquide entière",
-   "100 g de cerneaux de noix",
-   "150 g de gorgonzola",
+   "800 g de rôti de bœuf",
+   "2 c. à soupe d'huile neutre",
+   "3 gousses d'ail",
+   "1 branche de thym",
+   "1 branche de romarin",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Rôti de bœuf au four",
   "Pâtes aux poires, noix et gorgonzola",
   "Cuisses de poulet rôti, champignons et marrons",
   "Gratin de gnocchis au reblochon et lard fumé",
@@ -44,32 +40,9 @@
   "Poulet sauce moutarde",
   "Tarte fine aux poireaux et chèvre frais",
   "Gratin de pâtes à la viande hachée",
-  "Saumon à la crème et au pesto",
-  "Saucisses aux lentilles"
+  "Saumon à la crème et au pesto"
  ],
  "menu": [
-  {
-   "date": "2026-12-20",
-   "nom": "Pâtes aux poires, noix et gorgonzola",
-   "temps": "30 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/pates-aux-poires-noix-et-gorgonzola-2133",
-   "portions": 4,
-   "ingredients": [
-    "400 g de pâtes",
-    "2 échalotes",
-    "Huile d'olive",
-    "2 poires",
-    "1 c. à café de sucre en poudre",
-    "100 ml de vinaigre balsamique",
-    "70 ml de bouillon de légumes",
-    "150 ml de crème liquide entière",
-    "100 g de cerneaux de noix",
-    "150 g de gorgonzola",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-21",
    "nom": "Rôti de bœuf au four",
