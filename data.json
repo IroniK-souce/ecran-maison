@@ -1,25 +1,26 @@
 {
- "date": "2026-12-21",
- "maj": "06:17",
+ "date": "2026-12-22",
+ "maj": "06:18",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Rôti de bœuf au four",
-  "temps": "40 min",
+  "nom": "Truites meunière",
+  "temps": "20 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/roti-de-boeuf-au-four-cuisson-facile-et-rapide-2452",
+  "url": "https://www.demotivateur.fr/food/recette-truites-ou-merlans-meuniere-12346",
   "portions": 4,
   "ingredients": [
-   "800 g de rôti de bœuf",
-   "2 c. à soupe d'huile neutre",
-   "3 gousses d'ail",
-   "1 branche de thym",
-   "1 branche de romarin",
-   "Sel, poivre"
+   "4 truites",
+   "Farine",
+   "Beurre",
+   "2 gousses d'ail",
+   "1 citron",
+   "Persil"
   ]
  },
  "plats_recents": [
+  "Truites meunière",
   "Rôti de bœuf au four",
   "Pâtes aux poires, noix et gorgonzola",
   "Cuisses de poulet rôti, champignons et marrons",
@@ -39,27 +40,9 @@
   "Gratin de gnocchis au potimarron",
   "Poulet sauce moutarde",
   "Tarte fine aux poireaux et chèvre frais",
-  "Gratin de pâtes à la viande hachée",
-  "Saumon à la crème et au pesto"
+  "Gratin de pâtes à la viande hachée"
  ],
  "menu": [
-  {
-   "date": "2026-12-21",
-   "nom": "Rôti de bœuf au four",
-   "temps": "40 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/roti-de-boeuf-au-four-cuisson-facile-et-rapide-2452",
-   "portions": 4,
-   "ingredients": [
-    "800 g de rôti de bœuf",
-    "2 c. à soupe d'huile neutre",
-    "3 gousses d'ail",
-    "1 branche de thym",
-    "1 branche de romarin",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-22",
    "nom": "Truites meunière",
@@ -94,17 +77,103 @@
     "100 g de fromage râpé (comté)",
     "Poivre"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "nom": "Noix de Saint-Jacques et fondue de poireaux",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "mesrecettes.leclerc",
+   "url": "https://mesrecettes.leclerc/fr/pdf/recette/957",
+   "portions": 4,
+   "ingredients": [
+    "12 noix de Saint-Jacques",
+    "2 poireaux",
+    "15 cl de vin blanc",
+    "20 cl de crème fraîche épaisse",
+    "20 g de beurre demi-sel",
+    "1 c. à soupe d'huile d'olive",
+    "Ciboulette",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "nom": "Filet mignon de porc au miel, moutarde et pommes caramélisées",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/filet-mignon-de-porc-a-la-moutarde-miel-et-pommes-caramelisees-3096",
+   "portions": 4,
+   "ingredients": [
+    "600 g de filet mignon de porc",
+    "2 c. à soupe de moutarde à l'ancienne",
+    "2 c. à soupe de miel",
+    "2 pommes",
+    "20 g de beurre",
+    "1 branche de thym ou de romarin",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "nom": "Gratin de ravioles au comté",
+   "temps": "18 min",
+   "difficulte": "Facile",
+   "source": "mariefoodtips.com",
+   "url": "https://mariefoodtips.com/gratin-de-ravioles",
+   "portions": 6,
+   "ingredients": [
+    "8 plaques de ravioles du Dauphiné (480 g)",
+    "20 cl de crème fluide entière",
+    "150 g de comté râpé",
+    "Quelques brins de ciboulette",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "nom": "Risotto crémeux aux champignons",
+   "temps": "35 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/risotto-cremeux-aux-champignons-2954",
+   "portions": 4,
+   "ingredients": [
+    "320 g de riz arborio",
+    "500 g de champignons (cèpes et champignons de Paris)",
+    "1,2 l de bouillon de volaille chaud",
+    "150 ml de vin blanc sec",
+    "1 oignon",
+    "2 gousses d'ail",
+    "80 g de parmesan râpé",
+    "3 c. à soupe d'huile d'olive",
+    "2 c. à soupe de beurre",
+    "Persil frais",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "nom": "Tagliatelles de poireaux au curry et œuf mollet",
+   "temps": "20 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/tagliatelles-de-poireaux-au-curry-et-oeuf-mollet-38031",
+   "portions": 4,
+   "ingredients": [
+    "4 poireaux",
+    "4 œufs",
+    "10 cl de crème liquide",
+    "1 gousse d'ail",
+    "1 c. à café de curry en poudre",
+    "1/2 bouquet de persil",
+    "Poivre"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-21",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
   {
    "date": "2026-12-23",
    "debut": "09:00",
@@ -130,6 +199,13 @@
    "date": "2026-12-26",
    "debut": "09:00",
    "fin": "16:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-28",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
