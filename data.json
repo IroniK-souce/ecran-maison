@@ -1,25 +1,27 @@
 {
- "date": "2026-12-22",
- "maj": "06:18",
+ "date": "2026-12-23",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Truites meunière",
-  "temps": "20 min",
+  "nom": "Soupe à l'oignon gratinée",
+  "temps": "45 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette-truites-ou-merlans-meuniere-12346",
+  "url": "https://www.demotivateur.fr/food/recette/soupe-a-l-oignon-facile-2238",
   "portions": 4,
   "ingredients": [
-   "4 truites",
-   "Farine",
-   "Beurre",
-   "2 gousses d'ail",
-   "1 citron",
-   "Persil"
+   "5 gros oignons",
+   "30 g de beurre",
+   "1 c. à soupe de farine",
+   "1 l de bouillon de volaille chaud",
+   "4 tranches épaisses de pain de campagne",
+   "100 g de fromage râpé (comté)",
+   "Poivre"
   ]
  },
  "plats_recents": [
+  "Soupe à l'oignon gratinée",
   "Truites meunière",
   "Rôti de bœuf au four",
   "Pâtes aux poires, noix et gorgonzola",
@@ -39,27 +41,9 @@
   "Côtes de porc aux pommes",
   "Gratin de gnocchis au potimarron",
   "Poulet sauce moutarde",
-  "Tarte fine aux poireaux et chèvre frais",
-  "Gratin de pâtes à la viande hachée"
+  "Tarte fine aux poireaux et chèvre frais"
  ],
  "menu": [
-  {
-   "date": "2026-12-22",
-   "nom": "Truites meunière",
-   "temps": "20 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette-truites-ou-merlans-meuniere-12346",
-   "portions": 4,
-   "ingredients": [
-    "4 truites",
-    "Farine",
-    "Beurre",
-    "2 gousses d'ail",
-    "1 citron",
-    "Persil"
-   ]
-  },
   {
    "date": "2026-12-23",
    "nom": "Soupe à l'oignon gratinée",
