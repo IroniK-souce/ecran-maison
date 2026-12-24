@@ -1,26 +1,28 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Soupe à l'oignon gratinée",
-  "temps": "45 min",
+  "nom": "Noix de Saint-Jacques et fondue de poireaux",
+  "temps": "25 min",
   "difficulte": "Facile",
-  "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/soupe-a-l-oignon-facile-2238",
+  "source": "mesrecettes.leclerc",
+  "url": "https://mesrecettes.leclerc/fr/pdf/recette/957",
   "portions": 4,
   "ingredients": [
-   "5 gros oignons",
-   "30 g de beurre",
-   "1 c. à soupe de farine",
-   "1 l de bouillon de volaille chaud",
-   "4 tranches épaisses de pain de campagne",
-   "100 g de fromage râpé (comté)",
-   "Poivre"
+   "12 noix de Saint-Jacques",
+   "2 poireaux",
+   "15 cl de vin blanc",
+   "20 cl de crème fraîche épaisse",
+   "20 g de beurre demi-sel",
+   "1 c. à soupe d'huile d'olive",
+   "Ciboulette",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Noix de Saint-Jacques et fondue de poireaux",
   "Soupe à l'oignon gratinée",
   "Truites meunière",
   "Rôti de bœuf au four",
@@ -40,28 +42,9 @@
   "Cabillaud épicé au lait de coco",
   "Côtes de porc aux pommes",
   "Gratin de gnocchis au potimarron",
-  "Poulet sauce moutarde",
-  "Tarte fine aux poireaux et chèvre frais"
+  "Poulet sauce moutarde"
  ],
  "menu": [
-  {
-   "date": "2026-12-23",
-   "nom": "Soupe à l'oignon gratinée",
-   "temps": "45 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/soupe-a-l-oignon-facile-2238",
-   "portions": 4,
-   "ingredients": [
-    "5 gros oignons",
-    "30 g de beurre",
-    "1 c. à soupe de farine",
-    "1 l de bouillon de volaille chaud",
-    "4 tranches épaisses de pain de campagne",
-    "100 g de fromage râpé (comté)",
-    "Poivre"
-   ]
-  },
   {
    "date": "2026-12-24",
    "nom": "Noix de Saint-Jacques et fondue de poireaux",
@@ -159,13 +142,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-23",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-24",
    "debut": "17:00",
    "fin": "23:00",
@@ -190,6 +166,13 @@
    "date": "2026-12-28",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-30",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
