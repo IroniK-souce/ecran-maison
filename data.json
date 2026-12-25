@@ -1,27 +1,27 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Noix de Saint-Jacques et fondue de poireaux",
+  "nom": "Filet mignon de porc au miel, moutarde et pommes caramélisées",
   "temps": "25 min",
   "difficulte": "Facile",
-  "source": "mesrecettes.leclerc",
-  "url": "https://mesrecettes.leclerc/fr/pdf/recette/957",
+  "source": "demotivateur.fr",
+  "url": "https://www.demotivateur.fr/food/recette/filet-mignon-de-porc-a-la-moutarde-miel-et-pommes-caramelisees-3096",
   "portions": 4,
   "ingredients": [
-   "12 noix de Saint-Jacques",
-   "2 poireaux",
-   "15 cl de vin blanc",
-   "20 cl de crème fraîche épaisse",
-   "20 g de beurre demi-sel",
-   "1 c. à soupe d'huile d'olive",
-   "Ciboulette",
+   "600 g de filet mignon de porc",
+   "2 c. à soupe de moutarde à l'ancienne",
+   "2 c. à soupe de miel",
+   "2 pommes",
+   "20 g de beurre",
+   "1 branche de thym ou de romarin",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Filet mignon de porc au miel, moutarde et pommes caramélisées",
   "Noix de Saint-Jacques et fondue de poireaux",
   "Soupe à l'oignon gratinée",
   "Truites meunière",
@@ -41,29 +41,9 @@
   "Omelette aux champignons",
   "Cabillaud épicé au lait de coco",
   "Côtes de porc aux pommes",
-  "Gratin de gnocchis au potimarron",
-  "Poulet sauce moutarde"
+  "Gratin de gnocchis au potimarron"
  ],
  "menu": [
-  {
-   "date": "2026-12-24",
-   "nom": "Noix de Saint-Jacques et fondue de poireaux",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "mesrecettes.leclerc",
-   "url": "https://mesrecettes.leclerc/fr/pdf/recette/957",
-   "portions": 4,
-   "ingredients": [
-    "12 noix de Saint-Jacques",
-    "2 poireaux",
-    "15 cl de vin blanc",
-    "20 cl de crème fraîche épaisse",
-    "20 g de beurre demi-sel",
-    "1 c. à soupe d'huile d'olive",
-    "Ciboulette",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-25",
    "nom": "Filet mignon de porc au miel, moutarde et pommes caramélisées",
@@ -142,13 +122,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-24",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-25",
    "debut": "09:00",
    "fin": "17:00",
@@ -173,6 +146,13 @@
    "date": "2026-12-30",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2026-12-31",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
