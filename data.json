@@ -1,24 +1,31 @@
 {
- "date": "2026-12-26",
- "maj": "06:17",
+ "date": "2026-12-27",
+ "maj": "06:19",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Gratin de ravioles au comté",
-  "temps": "18 min",
+  "nom": "Risotto crémeux aux champignons",
+  "temps": "35 min",
   "difficulte": "Facile",
-  "source": "mariefoodtips.com",
-  "url": "https://mariefoodtips.com/gratin-de-ravioles",
-  "portions": 6,
+  "source": "demotivateur.fr",
+  "url": "https://www.demotivateur.fr/food/recette/risotto-cremeux-aux-champignons-2954",
+  "portions": 4,
   "ingredients": [
-   "8 plaques de ravioles du Dauphiné (480 g)",
-   "20 cl de crème fluide entière",
-   "150 g de comté râpé",
-   "Quelques brins de ciboulette",
+   "320 g de riz arborio",
+   "500 g de champignons (cèpes et champignons de Paris)",
+   "1,2 l de bouillon de volaille chaud",
+   "150 ml de vin blanc sec",
+   "1 oignon",
+   "2 gousses d'ail",
+   "80 g de parmesan râpé",
+   "3 c. à soupe d'huile d'olive",
+   "2 c. à soupe de beurre",
+   "Persil frais",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Risotto crémeux aux champignons",
   "Gratin de ravioles au comté",
   "Filet mignon de porc au miel, moutarde et pommes caramélisées",
   "Noix de Saint-Jacques et fondue de poireaux",
@@ -38,26 +45,9 @@
   "Velouté d'hiver poireaux et pommes de terre",
   "Poulet au curry et patates douces",
   "Omelette aux champignons",
-  "Cabillaud épicé au lait de coco",
-  "Côtes de porc aux pommes"
+  "Cabillaud épicé au lait de coco"
  ],
  "menu": [
-  {
-   "date": "2026-12-26",
-   "nom": "Gratin de ravioles au comté",
-   "temps": "18 min",
-   "difficulte": "Facile",
-   "source": "mariefoodtips.com",
-   "url": "https://mariefoodtips.com/gratin-de-ravioles",
-   "portions": 6,
-   "ingredients": [
-    "8 plaques de ravioles du Dauphiné (480 g)",
-    "20 cl de crème fluide entière",
-    "150 g de comté râpé",
-    "Quelques brins de ciboulette",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-27",
    "nom": "Risotto crémeux aux champignons",
@@ -97,17 +87,102 @@
     "1/2 bouquet de persil",
     "Poivre"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "nom": "Saucisses aux lentilles et carottes",
+   "temps": "35 min",
+   "difficulte": "Facile",
+   "source": "stephanelarue.com",
+   "url": "https://stephanelarue.com/saucisses-aux-lentilles-la-recette-reconfortante-prete-en-35-minutes/",
+   "portions": 4,
+   "ingredients": [
+    "250 g de lentilles vertes",
+    "4 saucisses de Toulouse",
+    "2 carottes",
+    "1 oignon",
+    "1 gousse d'ail",
+    "1 feuille de laurier",
+    "1 c. à soupe d'huile d'olive",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "nom": "Œufs cocotte aux épinards et parmesan",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "darty.com (750g)",
+   "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/oeufs-cocotte-aux-epinards",
+   "portions": 4,
+   "ingredients": [
+    "150 g d'épinards",
+    "4 œufs",
+    "4 c. à café de parmesan râpé",
+    "Un filet d'huile",
+    "Beurre pour les ramequins",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "nom": "Magret de canard à l'orange et au miel",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/magret-de-canard-a-l-orange-2610",
+   "portions": 4,
+   "ingredients": [
+    "2 magrets de canard",
+    "3 oranges non traitées",
+    "2 c. à soupe de miel",
+    "Romarin",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "nom": "Filets de colin, crème légère au citron",
+   "temps": "30 min",
+   "difficulte": "Facile",
+   "source": "mesrecettes.leclerc",
+   "url": "https://mesrecettes.leclerc/fr/pdf/recette/499",
+   "portions": 4,
+   "ingredients": [
+    "4 filets ou tranches de colin",
+    "2 citrons",
+    "1 oignon",
+    "10 cl de crème liquide allégée",
+    "1 c. à soupe de moutarde",
+    "Un peu de beurre",
+    "Huile d'olive",
+    "Persil",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "nom": "Gratin de pâtes aux champignons",
+   "temps": "40 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/gratin-de-pates-aux-champignons-2258",
+   "portions": 4,
+   "ingredients": [
+    "400 g de pâtes",
+    "400 g de champignons de Paris",
+    "1 oignon",
+    "2 gousses d'ail",
+    "2 c. à soupe de thym séché",
+    "20 cl de crème liquide",
+    "150 g de fromage râpé",
+    "Huile d'olive",
+    "Sel, poivre"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-26",
-   "debut": "09:00",
-   "fin": "16:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
   {
    "date": "2026-12-28",
    "debut": "17:00",
@@ -133,6 +208,13 @@
    "date": "2027-01-01",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2027-01-02",
+   "debut": "09:00",
+   "fin": "16:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
