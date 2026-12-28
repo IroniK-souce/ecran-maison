@@ -1,30 +1,27 @@
 {
- "date": "2026-12-27",
- "maj": "06:19",
+ "date": "2026-12-28",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Risotto crémeux aux champignons",
-  "temps": "35 min",
+  "nom": "Tagliatelles de poireaux au curry et œuf mollet",
+  "temps": "20 min",
   "difficulte": "Facile",
   "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/risotto-cremeux-aux-champignons-2954",
+  "url": "https://www.demotivateur.fr/food/tagliatelles-de-poireaux-au-curry-et-oeuf-mollet-38031",
   "portions": 4,
   "ingredients": [
-   "320 g de riz arborio",
-   "500 g de champignons (cèpes et champignons de Paris)",
-   "1,2 l de bouillon de volaille chaud",
-   "150 ml de vin blanc sec",
-   "1 oignon",
-   "2 gousses d'ail",
-   "80 g de parmesan râpé",
-   "3 c. à soupe d'huile d'olive",
-   "2 c. à soupe de beurre",
-   "Persil frais",
-   "Sel, poivre"
+   "4 poireaux",
+   "4 œufs",
+   "10 cl de crème liquide",
+   "1 gousse d'ail",
+   "1 c. à café de curry en poudre",
+   "1/2 bouquet de persil",
+   "Poivre"
   ]
  },
  "plats_recents": [
+  "Tagliatelles de poireaux au curry et œuf mollet",
   "Risotto crémeux aux champignons",
   "Gratin de ravioles au comté",
   "Filet mignon de porc au miel, moutarde et pommes caramélisées",
@@ -44,32 +41,9 @@
   "Endives au jambon",
   "Velouté d'hiver poireaux et pommes de terre",
   "Poulet au curry et patates douces",
-  "Omelette aux champignons",
-  "Cabillaud épicé au lait de coco"
+  "Omelette aux champignons"
  ],
  "menu": [
-  {
-   "date": "2026-12-27",
-   "nom": "Risotto crémeux aux champignons",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/risotto-cremeux-aux-champignons-2954",
-   "portions": 4,
-   "ingredients": [
-    "320 g de riz arborio",
-    "500 g de champignons (cèpes et champignons de Paris)",
-    "1,2 l de bouillon de volaille chaud",
-    "150 ml de vin blanc sec",
-    "1 oignon",
-    "2 gousses d'ail",
-    "80 g de parmesan râpé",
-    "3 c. à soupe d'huile d'olive",
-    "2 c. à soupe de beurre",
-    "Persil frais",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-28",
    "nom": "Tagliatelles de poireaux au curry et œuf mollet",
