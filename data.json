@@ -1,26 +1,28 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Tagliatelles de poireaux au curry et œuf mollet",
-  "temps": "20 min",
+  "nom": "Saucisses aux lentilles et carottes",
+  "temps": "35 min",
   "difficulte": "Facile",
-  "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/tagliatelles-de-poireaux-au-curry-et-oeuf-mollet-38031",
+  "source": "stephanelarue.com",
+  "url": "https://stephanelarue.com/saucisses-aux-lentilles-la-recette-reconfortante-prete-en-35-minutes/",
   "portions": 4,
   "ingredients": [
-   "4 poireaux",
-   "4 œufs",
-   "10 cl de crème liquide",
+   "250 g de lentilles vertes",
+   "4 saucisses de Toulouse",
+   "2 carottes",
+   "1 oignon",
    "1 gousse d'ail",
-   "1 c. à café de curry en poudre",
-   "1/2 bouquet de persil",
-   "Poivre"
+   "1 feuille de laurier",
+   "1 c. à soupe d'huile d'olive",
+   "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Saucisses aux lentilles et carottes",
   "Tagliatelles de poireaux au curry et œuf mollet",
   "Risotto crémeux aux champignons",
   "Gratin de ravioles au comté",
@@ -40,28 +42,9 @@
   "Bavette à l'échalote et à l'estragon",
   "Endives au jambon",
   "Velouté d'hiver poireaux et pommes de terre",
-  "Poulet au curry et patates douces",
-  "Omelette aux champignons"
+  "Poulet au curry et patates douces"
  ],
  "menu": [
-  {
-   "date": "2026-12-28",
-   "nom": "Tagliatelles de poireaux au curry et œuf mollet",
-   "temps": "20 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/tagliatelles-de-poireaux-au-curry-et-oeuf-mollet-38031",
-   "portions": 4,
-   "ingredients": [
-    "4 poireaux",
-    "4 œufs",
-    "10 cl de crème liquide",
-    "1 gousse d'ail",
-    "1 c. à café de curry en poudre",
-    "1/2 bouquet de persil",
-    "Poivre"
-   ]
-  },
   {
    "date": "2026-12-29",
    "nom": "Saucisses aux lentilles et carottes",
@@ -158,13 +141,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-28",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-30",
    "debut": "09:00",
    "fin": "17:00",
@@ -189,6 +165,13 @@
    "date": "2027-01-02",
    "debut": "09:00",
    "fin": "16:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2027-01-04",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
