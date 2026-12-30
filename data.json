@@ -1,27 +1,26 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Saucisses aux lentilles et carottes",
-  "temps": "35 min",
+  "nom": "Œufs cocotte aux épinards et parmesan",
+  "temps": "25 min",
   "difficulte": "Facile",
-  "source": "stephanelarue.com",
-  "url": "https://stephanelarue.com/saucisses-aux-lentilles-la-recette-reconfortante-prete-en-35-minutes/",
+  "source": "darty.com (750g)",
+  "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/oeufs-cocotte-aux-epinards",
   "portions": 4,
   "ingredients": [
-   "250 g de lentilles vertes",
-   "4 saucisses de Toulouse",
-   "2 carottes",
-   "1 oignon",
-   "1 gousse d'ail",
-   "1 feuille de laurier",
-   "1 c. à soupe d'huile d'olive",
+   "150 g d'épinards",
+   "4 œufs",
+   "4 c. à café de parmesan râpé",
+   "Un filet d'huile",
+   "Beurre pour les ramequins",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Œufs cocotte aux épinards et parmesan",
   "Saucisses aux lentilles et carottes",
   "Tagliatelles de poireaux au curry et œuf mollet",
   "Risotto crémeux aux champignons",
@@ -41,29 +40,9 @@
   "Croque-monsieur façon raclette",
   "Bavette à l'échalote et à l'estragon",
   "Endives au jambon",
-  "Velouté d'hiver poireaux et pommes de terre",
-  "Poulet au curry et patates douces"
+  "Velouté d'hiver poireaux et pommes de terre"
  ],
  "menu": [
-  {
-   "date": "2026-12-29",
-   "nom": "Saucisses aux lentilles et carottes",
-   "temps": "35 min",
-   "difficulte": "Facile",
-   "source": "stephanelarue.com",
-   "url": "https://stephanelarue.com/saucisses-aux-lentilles-la-recette-reconfortante-prete-en-35-minutes/",
-   "portions": 4,
-   "ingredients": [
-    "250 g de lentilles vertes",
-    "4 saucisses de Toulouse",
-    "2 carottes",
-    "1 oignon",
-    "1 gousse d'ail",
-    "1 feuille de laurier",
-    "1 c. à soupe d'huile d'olive",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-30",
    "nom": "Œufs cocotte aux épinards et parmesan",
