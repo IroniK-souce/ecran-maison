@@ -1,25 +1,25 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Œufs cocotte aux épinards et parmesan",
+  "nom": "Magret de canard à l'orange et au miel",
   "temps": "25 min",
   "difficulte": "Facile",
-  "source": "darty.com (750g)",
-  "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/oeufs-cocotte-aux-epinards",
+  "source": "demotivateur.fr",
+  "url": "https://www.demotivateur.fr/food/recette/magret-de-canard-a-l-orange-2610",
   "portions": 4,
   "ingredients": [
-   "150 g d'épinards",
-   "4 œufs",
-   "4 c. à café de parmesan râpé",
-   "Un filet d'huile",
-   "Beurre pour les ramequins",
+   "2 magrets de canard",
+   "3 oranges non traitées",
+   "2 c. à soupe de miel",
+   "Romarin",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Magret de canard à l'orange et au miel",
   "Œufs cocotte aux épinards et parmesan",
   "Saucisses aux lentilles et carottes",
   "Tagliatelles de poireaux au curry et œuf mollet",
@@ -39,27 +39,9 @@
   "Salade tiède de lentilles au chèvre et noix",
   "Croque-monsieur façon raclette",
   "Bavette à l'échalote et à l'estragon",
-  "Endives au jambon",
-  "Velouté d'hiver poireaux et pommes de terre"
+  "Endives au jambon"
  ],
  "menu": [
-  {
-   "date": "2026-12-30",
-   "nom": "Œufs cocotte aux épinards et parmesan",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "darty.com (750g)",
-   "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/oeufs-cocotte-aux-epinards",
-   "portions": 4,
-   "ingredients": [
-    "150 g d'épinards",
-    "4 œufs",
-    "4 c. à café de parmesan râpé",
-    "Un filet d'huile",
-    "Beurre pour les ramequins",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2026-12-31",
    "nom": "Magret de canard à l'orange et au miel",
@@ -120,13 +102,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2026-12-30",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2026-12-31",
    "debut": "17:00",
    "fin": "23:00",
@@ -151,6 +126,13 @@
    "date": "2027-01-04",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2027-01-06",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
