@@ -1,24 +1,29 @@
 {
- "date": "2026-12-31",
- "maj": "06:17",
+ "date": "2027-01-01",
+ "maj": "06:19",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Magret de canard à l'orange et au miel",
-  "temps": "25 min",
+  "nom": "Filets de colin, crème légère au citron",
+  "temps": "30 min",
   "difficulte": "Facile",
-  "source": "demotivateur.fr",
-  "url": "https://www.demotivateur.fr/food/recette/magret-de-canard-a-l-orange-2610",
+  "source": "mesrecettes.leclerc",
+  "url": "https://mesrecettes.leclerc/fr/pdf/recette/499",
   "portions": 4,
   "ingredients": [
-   "2 magrets de canard",
-   "3 oranges non traitées",
-   "2 c. à soupe de miel",
-   "Romarin",
+   "4 filets ou tranches de colin",
+   "2 citrons",
+   "1 oignon",
+   "10 cl de crème liquide allégée",
+   "1 c. à soupe de moutarde",
+   "Un peu de beurre",
+   "Huile d'olive",
+   "Persil",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Filets de colin, crème légère au citron",
   "Magret de canard à l'orange et au miel",
   "Œufs cocotte aux épinards et parmesan",
   "Saucisses aux lentilles et carottes",
@@ -38,26 +43,9 @@
   "Poulet aux champignons et à la crème",
   "Salade tiède de lentilles au chèvre et noix",
   "Croque-monsieur façon raclette",
-  "Bavette à l'échalote et à l'estragon",
-  "Endives au jambon"
+  "Bavette à l'échalote et à l'estragon"
  ],
  "menu": [
-  {
-   "date": "2026-12-31",
-   "nom": "Magret de canard à l'orange et au miel",
-   "temps": "25 min",
-   "difficulte": "Facile",
-   "source": "demotivateur.fr",
-   "url": "https://www.demotivateur.fr/food/recette/magret-de-canard-a-l-orange-2610",
-   "portions": 4,
-   "ingredients": [
-    "2 magrets de canard",
-    "3 oranges non traitées",
-    "2 c. à soupe de miel",
-    "Romarin",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2027-01-01",
    "nom": "Filets de colin, crème légère au citron",
@@ -97,17 +85,106 @@
     "Huile d'olive",
     "Sel, poivre"
    ]
+  },
+  {
+   "date": "2027-01-03",
+   "nom": "Boulettes de bœuf sauce tomate",
+   "temps": "40 min",
+   "difficulte": "Facile",
+   "source": "stephanelarue.com",
+   "url": "https://stephanelarue.com/boulettes-de-boeuf-sauce-tomate-la-recette-familiale-en-40-minutes/",
+   "portions": 4,
+   "ingredients": [
+    "500 g de bœuf haché",
+    "2 oignons (1 petit, 1 moyen)",
+    "2 gousses d'ail",
+    "1 œuf",
+    "3 c. à soupe de chapelure",
+    "4 c. à soupe de lait",
+    "1 c. à café de moutarde de Dijon",
+    "1 c. à soupe d'huile d'olive",
+    "1 boîte de tomates concassées (400 g)",
+    "1 c. à soupe de concentré de tomate",
+    "1 c. à café d'origan",
+    "1 pincée de sucre",
+    "200 ml d'eau",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "nom": "Röstis de pommes de terre",
+   "temps": "20 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/roesti-aux-pomme-de-terre-1095",
+   "portions": 4,
+   "ingredients": [
+    "800 g de pommes de terre",
+    "1 oignon",
+    "2 gousses d'ail",
+    "1 œuf",
+    "1 c. à soupe de beurre",
+    "2 c. à soupe d'huile d'olive",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "nom": "Escalopes de veau à la normande",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "qooq.com",
+   "url": "https://www.qooq.com/printpdf/140732",
+   "portions": 4,
+   "ingredients": [
+    "4 escalopes de veau",
+    "200 g de champignons de Paris",
+    "5 c. à soupe de crème fraîche épaisse",
+    "15 cl de cidre brut",
+    "Beurre",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "nom": "Moules marinières",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "weightwatchers.com",
+   "url": "https://www.weightwatchers.com/fr/recette/moules-marinieres/5625ad98f0f249113467a367",
+   "portions": 6,
+   "ingredients": [
+    "3 kg de moules",
+    "75 cl de vin blanc",
+    "2 oignons",
+    "3 échalotes",
+    "6 gousses d'ail",
+    "3 brins de persil",
+    "3 c. à café de beurre doux",
+    "1 bouquet garni",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "nom": "Gnocchis à la crème et aux champignons",
+   "temps": "25 min",
+   "difficulte": "Facile",
+   "source": "demotivateur.fr",
+   "url": "https://www.demotivateur.fr/food/recette/gnocchi-a-la-creme-et-aux-champignons-627",
+   "portions": 4,
+   "ingredients": [
+    "350 g de gnocchis",
+    "250 g de champignons de Paris",
+    "1 gousse d'ail",
+    "15 cl de crème fraîche",
+    "Parmesan"
+   ]
   }
  ],
  "vigilance": {},
  "planning": [
-  {
-   "date": "2026-12-31",
-   "debut": "17:00",
-   "fin": "23:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
   {
    "date": "2027-01-01",
    "debut": "09:00",
@@ -133,6 +210,13 @@
    "date": "2027-01-06",
    "debut": "09:00",
    "fin": "17:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2027-01-07",
+   "debut": "17:00",
+   "fin": "23:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
