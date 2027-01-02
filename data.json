@@ -1,28 +1,29 @@
 {
- "date": "2027-01-01",
- "maj": "06:19",
+ "date": "2027-01-02",
+ "maj": "06:17",
  "agenda_relie": true,
  "agenda": [],
  "plat": {
-  "nom": "Filets de colin, crème légère au citron",
-  "temps": "30 min",
+  "nom": "Gratin de pâtes aux champignons",
+  "temps": "40 min",
   "difficulte": "Facile",
-  "source": "mesrecettes.leclerc",
-  "url": "https://mesrecettes.leclerc/fr/pdf/recette/499",
+  "source": "demotivateur.fr",
+  "url": "https://www.demotivateur.fr/food/recette/gratin-de-pates-aux-champignons-2258",
   "portions": 4,
   "ingredients": [
-   "4 filets ou tranches de colin",
-   "2 citrons",
+   "400 g de pâtes",
+   "400 g de champignons de Paris",
    "1 oignon",
-   "10 cl de crème liquide allégée",
-   "1 c. à soupe de moutarde",
-   "Un peu de beurre",
+   "2 gousses d'ail",
+   "2 c. à soupe de thym séché",
+   "20 cl de crème liquide",
+   "150 g de fromage râpé",
    "Huile d'olive",
-   "Persil",
    "Sel, poivre"
   ]
  },
  "plats_recents": [
+  "Gratin de pâtes aux champignons",
   "Filets de colin, crème légère au citron",
   "Magret de canard à l'orange et au miel",
   "Œufs cocotte aux épinards et parmesan",
@@ -42,30 +43,9 @@
   "Poisson pané",
   "Poulet aux champignons et à la crème",
   "Salade tiède de lentilles au chèvre et noix",
-  "Croque-monsieur façon raclette",
-  "Bavette à l'échalote et à l'estragon"
+  "Croque-monsieur façon raclette"
  ],
  "menu": [
-  {
-   "date": "2027-01-01",
-   "nom": "Filets de colin, crème légère au citron",
-   "temps": "30 min",
-   "difficulte": "Facile",
-   "source": "mesrecettes.leclerc",
-   "url": "https://mesrecettes.leclerc/fr/pdf/recette/499",
-   "portions": 4,
-   "ingredients": [
-    "4 filets ou tranches de colin",
-    "2 citrons",
-    "1 oignon",
-    "10 cl de crème liquide allégée",
-    "1 c. à soupe de moutarde",
-    "Un peu de beurre",
-    "Huile d'olive",
-    "Persil",
-    "Sel, poivre"
-   ]
-  },
   {
    "date": "2027-01-02",
    "nom": "Gratin de pâtes aux champignons",
@@ -186,13 +166,6 @@
  "vigilance": {},
  "planning": [
   {
-   "date": "2027-01-01",
-   "debut": "09:00",
-   "fin": "17:00",
-   "nom": "Travail",
-   "qui": "Anthony"
-  },
-  {
    "date": "2027-01-02",
    "debut": "09:00",
    "fin": "16:00",
@@ -217,6 +190,13 @@
    "date": "2027-01-07",
    "debut": "17:00",
    "fin": "23:00",
+   "nom": "Travail",
+   "qui": "Anthony"
+  },
+  {
+   "date": "2027-01-08",
+   "debut": "09:00",
+   "fin": "17:00",
    "nom": "Travail",
    "qui": "Anthony"
   }
